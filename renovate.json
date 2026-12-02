@@ -1,9 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Tuiscotti external Renovate config (G7): Cargo + Mise + Rust-toolchain only, dashboard on, bounded concurrency, weekly lockfile maintenance, no automerge.",
-  "extends": ["config:recommended", ":maintainLockFilesWeekly"],
+  "extends": ["config:recommended", ":maintainLockFilesWeekly", ":gitSignOff"],
   "enabledManagers": ["cargo", "mise", "rust-toolchain"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "automerge": false,
   "prConcurrentLimit": 5,
   "branchConcurrentLimit": 5,
@@ -16,6 +18,16 @@
       "matchDepNames": ["image", "image-compare", "fontdue"],
       "groupName": "render-font-codec",
       "automerge": false
+    },
+    {
+      "description": "pin-helper owns both platform-specific velnor-gen pins in mise.toml.",
+      "matchManagers": ["mise"],
+      "matchFileNames": ["/^mise[.]toml$/"],
+      "matchDepNames": [
+        "github:tailrocks/velnor-new",
+        "cargo:https://github.com/tailrocks/velnor-new"
+      ],
+      "enabled": false
     },
     {
       "description": "Rust toolchain and Mise tool pins stay consistent; MSRV (rust-version) bumps remain manual and ride review on these PRs.",
