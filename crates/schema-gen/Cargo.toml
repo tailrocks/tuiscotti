@@ -45,5 +45,5 @@ allow_attributes = "warn"
 prost = "=0.14.4"
 prost-types = "=0.14.4"
 protoc-bin-vendored = "=3.3.0"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 toml = "=1.2.1"
