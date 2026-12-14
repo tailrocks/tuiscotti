@@ -109,14 +109,10 @@ fn is_device_name(segment: &str) -> bool {
         return true;
     }
     let bytes = stem.as_bytes();
-    if bytes.len() == 4
+    bytes.len() == 4
         && (stem.starts_with("com") || stem.starts_with("lpt"))
         && bytes[3].is_ascii_digit()
         && bytes[3] != b'0'
-    {
-        return true;
-    }
-    false
 }
 pub(super) fn check_grid_limits(cols: u32, rows: u32, cells: usize) -> Result<(), SampleError> {
     if cols == 0 || rows == 0 {
