@@ -1,0 +1,4 @@
+Cargo.toml	tuiscotti	crates/tuiscotti/Cargo.toml
+Cargo.toml	tuiscotti-cli	crates/tuiscotti-cli/Cargo.toml
+clippy.toml	tuiscotti	crates/tuiscotti/Cargo.toml
+clippy.toml	tuiscotti-cli	crates/tuiscotti-cli/Cargo.toml
