@@ -2,7 +2,6 @@ use crate::sample::embedded_png::png::test_utils::*;
 use crate::sample::embedded_png::png::{
     Decoder, DecodingError, Reader, ScaledFloat, SourceChromaticities, SrgbRenderingIntent, Unit,
 };
-use approx::assert_relative_eq;
 use byteorder::WriteBytesExt;
 use std::borrow::Cow;
 use std::cell::RefCell;

@@ -40,7 +40,6 @@ cc = "1"
 
 [dev-dependencies]
 base64.workspace = true
-approx.workspace = true
 byteorder.workspace = true
 glob.workspace = true
 miniz_oxide.workspace = true

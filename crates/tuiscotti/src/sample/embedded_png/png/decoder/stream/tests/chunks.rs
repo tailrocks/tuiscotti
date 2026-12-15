@@ -149,20 +149,20 @@ fn test_cicp_mdcv_and_clli_chunks() -> std::result::Result<(), Box<dyn std::erro
     assert!(cicp.is_video_full_range_image);
 
     let mdcv = required(info.mastering_display_color_volume, "mDCV chunk missing")?;
-    assert_relative_eq!(mdcv.chromaticities.red.0.into_value(), 0.680);
-    assert_relative_eq!(mdcv.chromaticities.red.1.into_value(), 0.320);
-    assert_relative_eq!(mdcv.chromaticities.green.0.into_value(), 0.265);
-    assert_relative_eq!(mdcv.chromaticities.green.1.into_value(), 0.690);
-    assert_relative_eq!(mdcv.chromaticities.blue.0.into_value(), 0.150);
-    assert_relative_eq!(mdcv.chromaticities.blue.1.into_value(), 0.060);
-    assert_relative_eq!(mdcv.chromaticities.white.0.into_value(), 0.3127);
-    assert_relative_eq!(mdcv.chromaticities.white.1.into_value(), 0.3290);
-    assert_relative_eq!(mdcv.min_luminance as f32 / 10_000.0, 0.01);
-    assert_relative_eq!(mdcv.max_luminance as f32 / 10_000.0, 5000.0);
+    assert_eq!(mdcv.chromaticities.red.0.into_value(), 0.680);
+    assert_eq!(mdcv.chromaticities.red.1.into_value(), 0.320);
+    assert_eq!(mdcv.chromaticities.green.0.into_value(), 0.265);
+    assert_eq!(mdcv.chromaticities.green.1.into_value(), 0.690);
+    assert_eq!(mdcv.chromaticities.blue.0.into_value(), 0.150);
+    assert_eq!(mdcv.chromaticities.blue.1.into_value(), 0.060);
+    assert_eq!(mdcv.chromaticities.white.0.into_value(), 0.3127);
+    assert_eq!(mdcv.chromaticities.white.1.into_value(), 0.3290);
+    assert_eq!(mdcv.min_luminance as f32 / 10_000.0, 0.01);
+    assert_eq!(mdcv.max_luminance as f32 / 10_000.0, 5000.0);
 
     let clli = required(info.content_light_level, "cLLI chunk missing")?;
-    assert_relative_eq!(clli.max_content_light_level as f32 / 10_000.0, 4000.0);
-    assert_relative_eq!(clli.max_frame_average_light_level as f32 / 10_000.0, 2627.0);
+    assert_eq!(clli.max_content_light_level as f32 / 10_000.0, 4000.0);
+    assert_eq!(clli.max_frame_average_light_level as f32 / 10_000.0, 2627.0);
     Ok(())
 }
 

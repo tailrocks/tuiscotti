@@ -99,11 +99,6 @@
               ]
             },
             {
-              "name": "approx",
-              "kind": "dev",
-              "manifest": null
-            },
-            {
               "name": "base64",
               "kind": "dev",
               "manifest": null
@@ -410,9 +405,9 @@
     }
   },
   "manifests": {
-    "Cargo.toml": "7802f78656dab182ff87bdc817412ee33e4ae90bc4cd8e542bcb0adf9ad6bc40",
+    "Cargo.toml": "902f40349e0a73a61de43d0436c2dc514caa6789a2a9443193323dd457ea4210",
     "crates/tuiscotti-cli/Cargo.toml": "cc70d7238922c4b082de3957aa98d6773164e8cd21b3d5891c0d4d9003d4476e",
-    "crates/tuiscotti/Cargo.toml": "ad8c92276a8f5f8659f680974047f9e914d81536a2e0be0c9740be3b9d131f57"
+    "crates/tuiscotti/Cargo.toml": "29b1daa33c0cf4f2fadef872db8ba5861201febbc66e760bde7e30738fb4d0f3"
   },
   "layout": "a17836e4ee43deef9b255da1be91868ffad2bb808a0ee7816c7dfd89219cfa8f"
 }
