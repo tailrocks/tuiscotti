@@ -12,5 +12,5 @@
 #define ZSTD_DECODER_INTERNAL_BUFFER (128 << 10)
 #include "decompress/zstd_decompress_internal.h"
 
-typedef char tuiscotti_zstd_version_must_match[(ZSTD_VERSION_NUMBER == 10507) ? 1 : -1];
+typedef char tuiscotti_zstd_version_must_match[(ZSTD_VERSION_NUMBER == 10600) ? 1 : -1];
 typedef char tuiscotti_zstd_context_must_fit[(sizeof(struct ZSTD_DCtx_s) <= 1073741824) ? 1 : -1];
