@@ -410,7 +410,7 @@
     }
   },
   "manifests": {
-    "Cargo.toml": "970b795f1d49de99300fa1baf162767375637b049da61cde8844dd0c44c307fb",
+    "Cargo.toml": "7802f78656dab182ff87bdc817412ee33e4ae90bc4cd8e542bcb0adf9ad6bc40",
     "crates/tuiscotti-cli/Cargo.toml": "cc70d7238922c4b082de3957aa98d6773164e8cd21b3d5891c0d4d9003d4476e",
     "crates/tuiscotti/Cargo.toml": "ad8c92276a8f5f8659f680974047f9e914d81536a2e0be0c9740be3b9d131f57"
   },
